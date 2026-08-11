@@ -1,0 +1,6 @@
+@Example2_Mini_HostAddress = http://localhost:5162
+
+GET {{Example2_Mini_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

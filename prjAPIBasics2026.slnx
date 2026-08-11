@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Example 3 Controlers/Example 3 Controlers.csproj" Id="a02836db-c9dd-4f03-b5d4-251a54232137" />
+  <Project Path="Example1-MiniAPI/Example1-MiniAPI.csproj" />
+  <Project Path="Example2 Mini/Example2 Mini.csproj" Id="42938ca1-0767-479b-bd5a-768a9f7877f2" />
+</Solution>
